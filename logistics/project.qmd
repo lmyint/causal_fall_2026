@@ -62,12 +62,33 @@ Each group will turn in a **paper**, give a **presentation**, and participate in
 
 **Important dates:**
 
-- Final paper due Thursday, December 10 at midnight
-- Final presentations TBD
+- Thursday, December 10 at midnight: Final recorded video presentations and documentation due 
 
-## Paper
+## Documentation
 
-- **Format (data analysis option):** Your paper should resemble an academic journal article and have the following sections:
+Create a ZIP file of all data, code, and documentation for your project.
+
+Documentation should include:
+
+- Links to where you downloaded the data
+- Codebooks and data descriptions for the variables you used in your analyses (this may be part of the Quarto files described next)
+- Quarto files that contain the code to reproduce your analyses with sufficient text between code chunks for someone to follow what was done
+
+## Presentation
+
+**Logistics:**
+
+- Record a 12-15 minute video presentation on your project
+    - Use Zoom to record your presentation and record to the cloud.
+- You will share a link to your recording on [this spreadsheet](https://moodle.macalester.edu/mod/url/view.php?id=337268).
+
+**Format:**
+
+- **Target audience:** Students who have taken Causal Inference. That is, your presentation should be understandable for the class but not pitched to introductory students.
+
+- **Bibliography:** Citations and references should be included throughout your presentation, but you can use any citation style you wish. What is important is that others are able to locate the references you provide.
+
+- **Data analysis option:** Your presentation should mirror the organization of an academic journal article and have the following sections:
     - **Introduction:**
         - Conduct a literature review using at least 3 sources. This literature review should provide necessary background for your investigation and explain how your work provides new understanding.
     - **Data and Methods:**
@@ -84,7 +105,7 @@ Each group will turn in a **paper**, give a **presentation**, and participate in
         - Discuss limitations of the analysis in terms of data quality, scope of the analysis, and generalizability. 
         - Discuss concrete future directions for the project.
 
-- **Format (advanced topic option):** Your paper should resemble a textbook chapter and have the following general structure:
+- **Advanced topic option:** Your presentation should mirror the structure of a textbook chapter and have the following general structure:
     - **Introduction:**
         - Give an overview of the method/topic and its importance in causal inference.
         - How does this method/topic relate to topics that we have covered in class?
@@ -93,13 +114,6 @@ Each group will turn in a **paper**, give a **presentation**, and participate in
         - Summarize when researchers would want to use this method/topic in their own work.
         - Discuss the limitations of this tutorial paper in terms of scope. e.g., "We did discuss concepts X, Y, and Z in this tutorial, but important subareas within this topic include A, B, and C (include citations to relevant articles where readers can learn more)."
 
-- **Bibliography:** In-text citations and references should follow the [APA format](https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/in_text_citations_author_authors.html).
-
-
-## Presentation
-
-- Format TBD. Options include (1) in-class presentations that are 10-12 minutes long with 2-5 minutes for questions
-- Decision will depend on how many groups there are and what we decide is the best option 
 
 <!--
 - 10-12 minute presentation with 2-5 minutes for questions
@@ -113,8 +127,14 @@ Each group will turn in a **paper**, give a **presentation**, and participate in
 
 **When?** During our final exam slot on Wednesday, December 16, 10:30am-12:30pm
 
-- Come prepared to share reflections on working on the project.
-- What did you learn?
+**Before the session:**
+
+- Please watch the recorded presentations of all other groups. (Links to recordings are available [here](https://moodle.macalester.edu/mod/url/view.php?id=337268).)
+- Review instructor feedback on your project.
+
+**During the session:** Come prepared to share reflections on working on the project.
+
+- What did you learn from working on the project itself, from feedback, from other groups?
 - What were some of the highs and lows of the project?
 - What was (unexpectedly) challenging? How did you overcome those challenges?
 - What do you want to remember/take with you from this experience?
